@@ -20,7 +20,7 @@ Nice to have features
 - Pas de voorraadlijsten na bestelling aan door te zeggen: ...aantal planten... gereserveerd via app.
 
 ###Mockup
-
+![](https://github.com/eddywallyfan/project10812806/blob/master/doc/project%20mockup.jpg)
 
 ###Data
 - Alle data die ik nodig heb (planten, aantallen, links naar foto's) krijg ik via de kwekerij waarvoor ik werk.
