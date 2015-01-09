@@ -19,7 +19,7 @@ Nice to have features
 - Schrijf de bestelling weg in een excel bestand zodat het voor de verkopende partij makkelijk door te voeren is.
 - Maak een kalender waarop aangegeven kan worden wanneer de bestelling geleverd of opgehaald moet worden: z.s.m. of kies datum
 - Pas de voorraadlijsten na bestelling aan door te zeggen: ...aantal planten... gereserveerd via app.
-
+- Zoekfunctie in de lijst, misschien optioneel sorteren per soort
 ###Mockup
 ![](https://github.com/eddywallyfan/project10812806/blob/master/doc/project%20mockup.jpg)
 ![](https://github.com/eddywallyfan/project10812806/blob/master/doc/project%20mockup1.jpg)
