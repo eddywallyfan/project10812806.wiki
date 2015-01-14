@@ -17,4 +17,5 @@
 - Modularization 3
 
 ### Mijn observaties
-- Over het algemeen kon Thomas de code wel begrijpen, al had hij wel behoefte aan meer comments omdat ik vrij veel uitleg moest geven
+- Over het algemeen kon Thomas de code wel begrijpen, al had hij wel behoefte aan meer comments omdat ik vrij veel uitleg moest geven.
+- Ik had de indruk dat hij de blokken code aardig begreep, aangezien hij soms vrij direct kon vertellen wat er gebeurde. De code is op dit moment nog vrij basic, daardoor is het misschien ook wel beter te volgen
