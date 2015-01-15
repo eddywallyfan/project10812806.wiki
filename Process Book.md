@@ -8,3 +8,7 @@
 - Hopen dat systeembeheer database codes vandaag mailt.
 - Winkelwagentje opknappen, zodat het werkt zoals ik wil.
 - Als ik tijd over heb (en nog geen toegang tot db) beginnen met openingsscherm, waar ik om gegevens ga vragen om ze vervolgens op te slaan.
+- Ben met beide dingen nog niet zover gekomen, krijg donderdagochtend wel toegang naar de server.
+
+### Donderdag 15 januari
+- Krijg in de loop van de ochtend toegang tot een stukje JSON dat gekoppeld is aan de database. Vandaag is een kwestie van zorgen dat ik dat in kan laden en er een mooie listview van kan maken. Als dit werkt verder
