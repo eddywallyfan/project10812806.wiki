@@ -11,4 +11,8 @@
 - Ben met beide dingen nog niet zover gekomen, krijg donderdagochtend wel toegang naar de server.
 
 ### Donderdag 15 januari
-- Krijg in de loop van de ochtend toegang tot een stukje JSON dat gekoppeld is aan de database. Vandaag is een kwestie van zorgen dat ik dat in kan laden en er een mooie listview van kan maken. Als dit werkt verder
+- Krijg in de loop van de ochtend toegang tot een stukje JSON dat gekoppeld is aan de database. Vandaag is een kwestie van zorgen dat ik dat in kan laden en er een mooie listview van kan maken. Als dit werkt verder.
+- Dit is niet helemaal gelukt, morgen verder.
+
+### Vrijdag 16 januari
+- Verder met het inladen van JSON in listview
