@@ -15,4 +15,17 @@
 - Dit is niet helemaal gelukt, morgen verder.
 
 ### Vrijdag 16 januari
-- Verder met het inladen van JSON in listview
+- Verder met het inladen van JSON in listview, niet gelukt
+
+### Zaterdag 17 januari
+- Verder met het inladen van JSON in listview, niet gelukt
+
+### Zondag 18 januari
+- Verder met het inladen van JSON in listview, niet gelukt
+
+### Maandag 19 januari
+- Verder met het inladen van JSON in listview, gelukt
+
+### Dinsdag 20 januari
+- Ga vandaag proberen de foto's van URL om te zetten naar bmp zodat ik die ook kan gebruiken.
+- Gegevens doorsturen naar andere activities
