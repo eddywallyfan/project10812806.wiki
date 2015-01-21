@@ -44,3 +44,6 @@
 ### Opmerkingen:
 - Duidelijke structuur
 - Iets spannendere layout
+
+### Mijn observaties
+- Ik had het idee dat Marc de code wel aardig begreep. We zijn er een beetje doorheen gelopen en het viel me op dat hij weinig vragen hoefde te stellen. We doen voor een deel hetzelfde (JSON inladen via webpagina), en daar hebben we wat ideeën over uitgewisseld.
