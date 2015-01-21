@@ -29,3 +29,7 @@
 ### Dinsdag 20 januari
 - Ga vandaag proberen de foto's van URL om te zetten naar bmp zodat ik die ook kan gebruiken.
 - Gegevens doorsturen naar andere activities
+- Ben eigenlijk vooral bezig geweest met het doorsturen van de gegevens, de foto's moeten nog gedaan worden
+
+### Woensdag 21 januari
+- Vandaag wel verder met foto's inladen via de Picasso library
