@@ -36,5 +36,9 @@
 - Uiteindelijk niet gedaan, bezig geweest met SQLite proberen op te zetten om alle gegevens makkelijker rond te sturen. Kwam er nog niet helemaal uit.
 
 ### Donderdag 22 januari
-- Hulp vragen met foto's en daarna hoe ik de SQLite het best kan implementeren.
-- Tijd over zoekfunctie en email sturen implementeren en dan is de MVP af
+- Hulp vragen met foto's en daarna hoe ik de SQLite het best kan implementeren. Niet gedaan, Class voor gemaakt
+- Tijd over zoekfunctie en email sturen implementeren en dan is de MVP af, email bijna rond. Zoek niet.
+
+### Vrijdag 23 januari
+- Nog een kleine TODO: Listviews op orde brengen met CustomListAdapter en mailfunctie goed maken.
+- Weekend: layout opknappen en zoekfunctie
