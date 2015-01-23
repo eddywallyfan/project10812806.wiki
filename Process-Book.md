@@ -1,6 +1,6 @@
 # Process Book
 ### Dinsdag 13 januari
-- Er licht een verzoek bij de systeembeheerder om toegang te krijgen tot de database die ook voor de website gebruikt wordt. Ik hoop zo snel mogelijk toegang te krijgen tot deze data.
+- Er is een verzoek bij de systeembeheerder ingediend om toegang te krijgen tot de database die ook voor de website gebruikt wordt. Ik hoop zo snel mogelijk toegang te krijgen tot deze data.
 - Ben bezig met het winkelwagen mechanisme. Zodat ik lijsten uit lijsten kan maken enz. Stukjes code op internet geknipt en geplakt, werkt nog niet helemaal als ik zou willen.
 - Gebeld met systeembeheerder, ze willen wel om tafel gaan zitten om het volledig in hun systeem te integreren. Beetje jammer dat die tafel in Zwolle staat... Eerst inlogcodes voor database, vandaag nog niet gehad.
 
