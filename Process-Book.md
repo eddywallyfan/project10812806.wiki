@@ -47,5 +47,8 @@
 - Layout iets aangepast, beetje met actionbar gestoeid. Ziet er wat netter uit nu
 
 ### Maandag 26 januari
-- Proberen plaatjes te laden
+- Proberen plaatjes te laden werkt!!!
 - Email sturen werkt, hij geeft alleen de pointer naar de order ipv de order zelf
+
+### Dinsdag 27 januari
+- TODO layout opknappen, plaatjes doorsturen en 2e listadapter maken.
