@@ -48,3 +48,4 @@
 
 ### Maandag 26 januari
 - Proberen plaatjes te laden
+- Email sturen werkt, hij geeft alleen de pointer naar de order ipv de order zelf
