@@ -42,3 +42,9 @@
 ### Vrijdag 23 januari
 - Nog een kleine TODO: Listviews op orde brengen met CustomListAdapter en mailfunctie goed maken.
 - Weekend: layout opknappen en zoekfunctie
+
+### Weekend 24 en 25 januari
+- Layout iets aangepast, beetje met actionbar gestoeid. Ziet er wat netter uit nu
+
+### Maandag 26 januari
+- Proberen plaatjes te laden
