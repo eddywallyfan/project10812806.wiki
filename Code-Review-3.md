@@ -1,9 +1,9 @@
-*** Code review (Yasmina Kada)
+###Code review (Yasmina Kada)
 
-**** Names
+####Names
 Misschien kan je er over denken om toch een taal te kiezen voor de naamgeving van de classes. Ook methodes zijn Engels en Nederlands. In "StartschermActivity" is er een afwijkende naamkeuze voor een methode "btn_eerste".  
 
-**** Headers 
+####Headers 
 Comments 
 Presentation
 
