@@ -55,4 +55,7 @@
 - Plaatjes doorsturen aardig gelukt, layout 1e list klopt ook.
 
 ### Woensdag 28 januari
-- 2e listadapter en email afmaken (goede data doorgeven) -> MVP klaar
+- 2e listadapter en email afmaken (goede data doorgeven) -> MVP klaar gelukt.
+- Bezig met Search functie in actionbar
+- Bezig met sharedpreferences voor klantgegevens
+
