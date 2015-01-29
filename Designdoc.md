@@ -8,7 +8,7 @@ Ik werk op een boomkwekerij. Toen bekend werd dat ik me met apps ging bemoeien i
 ###Features app:  
 Mininale features
 - De app moet een lijst inladen van planten en het beschikbare aantal per soort.
-- Deze lijst moet ingeladen worden vanuit een SQL database op een server. Deze database moet automatisch het excel bestand inladen.
+- Deze lijst moet ingeladen worden via JSON van een website. Dit JSON bestand wordt doorgestuurd vanuit het systeem aan de serverside. Hij is dus altijd up-to-date 
 - Nadat er op een item is geklikt moet de plant in een winkelwagentje.
 - Het winkelwagentje kan vervolgens geleegd worden, er kunnen meer producten in het wagentje of er kan besteld worden.
 - Als er besteld wordt gaat er een mailtje met de inhoud van het winkelwagentje en de gegevens van de klant. In dit geval zal de klant dat zelf moeten invullen.
@@ -18,7 +18,7 @@ Mininale features
 Nice to have features
 - Schrijf de bestelling weg in een excel bestand zodat het voor de verkopende partij makkelijk door te voeren is.
 - Maak een kalender waarop aangegeven kan worden wanneer de bestelling geleverd of opgehaald moet worden: z.s.m. of kies datum
-- Pas de voorraadlijsten na bestelling aan door te zeggen: ...aantal planten... gereserveerd via app.
+- Pas de voorraadlijsten na bestelling aan door te zeggen: ...aantal planten... gereserveerd via app. Niet mogelijk
 - Zoekfunctie in de lijst, misschien optioneel sorteren per soort
 ###Mockup
 ![](https://github.com/eddywallyfan/project10812806/blob/master/doc/project%20mockup.jpg)
