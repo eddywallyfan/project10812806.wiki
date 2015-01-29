@@ -64,3 +64,4 @@
 - Zoeken en Sharedpref afmaken
 - Geen internet afvangen, gelukt; Hij laat een toast zien als je geen verbinding hebt
 - Shared Preferences werken, en komen netjes onder in de mail te staan
+- De zoekfunctie is niet helemaal gelukt en daarom uit de code verwijderd
