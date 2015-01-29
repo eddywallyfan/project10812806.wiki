@@ -63,4 +63,4 @@
 ### Donderdag 29 januari
 - Zoeken en Sharedpref afmaken
 - Geen internet afvangen
-
+- Shared Preferences werken, en komen netjes onder in de mail te staan
