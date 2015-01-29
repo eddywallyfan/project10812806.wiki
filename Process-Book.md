@@ -58,4 +58,9 @@
 - 2e listadapter en email afmaken (goede data doorgeven) -> MVP klaar gelukt.
 - Bezig met Search functie in actionbar
 - Bezig met sharedpreferences voor klantgegevens
+- Code opgeschoond
+
+### Donderdag 29 januari
+- Zoeken en Sharedpref afmaken
+- Geen internet afvangen
 
